@@ -1,0 +1,8 @@
+RELATÓRIO DO PACOTE
+- Estrutura Gradle multi-módulo: incluída (settings.gradle + app/).
+- Plugin Android Gradle: 8.7.3.
+- Workflow: Java 17 + Gradle 8.9 + assembleDebug + upload de artifact.
+- Activity: Java, WebView, atalhos e controles com foco.
+- Manifest: INTERNET, launcher Android e Leanback opcional.
+- Compilação real: NÃO executada neste ambiente.
+- Teste em TV física: NÃO executado.
